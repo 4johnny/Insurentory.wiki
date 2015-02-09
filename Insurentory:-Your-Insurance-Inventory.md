@@ -6,4 +6,4 @@ Project overview can be found on our Gist:  [Insurentory (Insurance Inventory)](
 
 User stories are located in our GitHub project:  [Insurentory - Issues](https://github.com/4johnny/Insurentory/issues)
 
-Mockups are here:  [Insurentory-Mockup.png](https://github.com/4johnny/Insurentory/blob/master/Insurentory-Mockup.png)
+Mockups are here:  [Insurentory-Mockup.png](https://github.com/4johnny/Insurentory/blob/master/Insurentory-Mockup/Insurentory-Mockup.png)
