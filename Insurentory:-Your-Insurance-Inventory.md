@@ -1,6 +1,6 @@
 Welcome to the Insurentory wiki!
 
-The easy way to document your assets for insuring your belongings!
+In association with [JozefLipovsky](https://github.com/JozefLipovsky), we are proud to present Insurentory!  The easy way to document your assets for insuring your belongings!
 
 Project overview can be found on our Gist:  [Insurentory (Insurance Inventory)](https://gist.github.com/4johnny/871b5eccd88a6ee7bb54)
 
