@@ -1,10 +1,10 @@
 ### Welcome to Insurentory!
 
-In association with [JozefLipovsky](https://github.com/JozefLipovsky), we are proud to present Insurentory!  The easy way to document your assets for insuring your belongings!
+In association with **[JozefLipovsky](https://github.com/JozefLipovsky)**, we are proud to present **Insurentory** - the easy way to document your belongings for insurance purposes!
 
 Every year when you need to document your assets and their value for insurance renewal, this tool makes your task a snap!
 
-NOTE:  Product is currently a functioning demo.
+_Note:  Product is currently a functioning demo._
 
 ### Quick Start
 
