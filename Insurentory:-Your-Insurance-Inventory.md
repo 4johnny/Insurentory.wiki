@@ -4,7 +4,7 @@ In association with [JozefLipovsky](https://github.com/JozefLipovsky), we are pr
 
 Every year when you need to document your assets and their value for insurance renewal, this tool makes your task a snap!
 
-NOTE:  Product is currently a functional demo.
+NOTE:  Product is currently a functioning demo.
 
 ### Quick Start
 
