@@ -4,6 +4,8 @@ In association with [JozefLipovsky](https://github.com/JozefLipovsky), we are pr
 
 Every year when you need to document your assets and their value for insurance renewal, this tool makes your task a snap!
 
+NOTE:  Product is currently a functional demo.
+
 ### Quick Start
 
 Create a new Insurentory (insurance inventory):
@@ -11,6 +13,8 @@ Create a new Insurentory (insurance inventory):
 1. Take photos of your assets and receipts.
 2. Enter monetary values.
 3. E-mail it to your insurance provider for a quote.
+4. Share it with your apartment mates.
+5. Set a reminder for next year.
 
 ### Details
 
